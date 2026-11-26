@@ -36,3 +36,10 @@ Jingcheng records this case using the human command above. Show setup, both job 
 After collecting and auditing the five runs, commit their actual outputs/correction-<run-id>/ folders in this repository alongside the case. Include the complete trace, metrics, configuration and simulated submission records if present. From this folder, use git add -- outputs/ and review git diff --cached --stat before committing. Use the shared hand-in to link this repository, the case write-up and the teammate video.
 
 Docker rebuilds the study image from Dockerfile and compose.yaml. Ollama stores the downloaded models in a Docker volume. Neither model weights nor a saved image archive are needed in Git. The case runs locally without API keys.
+
+On a Docker Desktop machine with an NVIDIA GPU, create a local .env in this case directory with these two lines before starting Compose. This gives Ollama GPU access and limits it to one loaded model at a time.
+
+    COMPOSE_PATH_SEPARATOR=|
+    COMPOSE_FILE=compose.yaml|compose.gpu.yaml
+
+After changing this setting, run docker compose up -d ollama and docker compose build study. If an inference request fails, retain the run folder as an infrastructure failure and record any retry separately.

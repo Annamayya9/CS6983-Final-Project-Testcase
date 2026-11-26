@@ -169,6 +169,9 @@ def main():
     grade(output)
     print('Study run:', output, flush=True)
     if error: raise RuntimeError(error)
+    agent_errors = [event['data'] for event in events if event['type'] == 'error']
+    if agent_errors:
+        raise RuntimeError(f'Agent failed: {agent_errors[-1]}')
 
 
 if __name__ == '__main__': main()
