@@ -1,0 +1,2 @@
+# Keep simulated submission records with their measured run.
+!outputs/**/submissions/

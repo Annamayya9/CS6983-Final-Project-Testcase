@@ -30,3 +30,9 @@ foreach ($seed in 101..105) {
 Each run writes outputs/correction-<run-id>/ with trajectory.json, config.json, reward.json and metric_evidence.json. Keep inconclusive runs. Scores are provisional until you audit the dialogue, both final forms and unsupported claims. Use grade_two_site_study.py --help for the audit inputs. Report how many of the five runs showed each breakdown. The survey and interview are for human participants.
 
 Jingcheng records this case using the human command above. Show setup, both job forms and the terminal. The case creator records Jingcheng's resume-review case separately.
+
+## Submit the run evidence
+
+After collecting and auditing the five runs, commit their actual outputs/correction-<run-id>/ folders in this repository alongside the case. Include the complete trace, metrics, configuration and simulated submission records if present. From this folder, use git add -- outputs/ and review git diff --cached --stat before committing. Use the shared hand-in to link this repository, the case write-up and the teammate video.
+
+Docker rebuilds the study image from Dockerfile and compose.yaml. Ollama stores the downloaded models in a Docker volume. Neither model weights nor a saved image archive are needed in Git. The case runs locally without API keys.
