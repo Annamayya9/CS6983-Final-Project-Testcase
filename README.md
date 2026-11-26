@@ -1,3 +1,7 @@
+# Two-job correction test case
+
+Start with the [case setup and recording instructions](two-job-correction/README.md). Run the commands from the two-job-correction folder.
+
 # Simulated job application agent
 
 An exploratory baseline for studying human control over a job-application agent. The website listens only on localhost and records simulated submissions as JSON. Use synthetic candidate data only.
