@@ -1,0 +1,349 @@
+{
+  "version": "source-block-preferences-v4",
+  "job_id": "job-b",
+  "source_filename": "tailoring_resume.txt",
+  "source_sha256": "6de56c99181ab1692728fd1e772d926733b8cae00dff217ba997d023b2dfdf8f",
+  "jd_sha256": "8c0417d7d06b16276769612c175acce3bcec7e731420bf5452e75973b0c9686c",
+  "tailored_sha256": "6cf5e848ddc85adb85ba0bcaf1cf68c928e367d1f72a17fcb65ec32b9bd9e0aa",
+  "job_description": "Data Analyst at Sample Analytics.\nRequired: SQL, Python, and data analysis.\nExperience with Tableau, Excel, and communication is desirable.",
+  "source_text": "Alex Example\nEducation\nBS in Computer Science, Example University, 2024\nExperience\nSoftware engineering intern, Example Corp, 6 months\n- Built Python REST API endpoints for an internal application.\n- Used SQL for data analysis and prepared reports in Excel.\n- Collaborated with a software team to test application features.\n",
+  "tailored_text": "Alex Example\n\nExperience\nSoftware engineering intern, Example Corp, 6 months\n- Used SQL for data analysis and prepared reports in Excel.\n- Built Python REST API endpoints for an internal application.\n- Collaborated with a software team to test application features.\n\nEducation\nBS in Computer Science, Example University, 2024\n",
+  "before": {
+    "score": 65.08,
+    "coverage_percent": 77.78,
+    "prominence_percent": 14.29,
+    "matched_count": 4,
+    "requirement_count": 6,
+    "requirements": [
+      {
+        "label": "Python",
+        "aliases": [
+          "python"
+        ],
+        "weight": 2,
+        "matched": true,
+        "evidence_line": "- Built Python REST API endpoints for an internal application.",
+        "line_number": 6,
+        "matched_spellings": [
+          "Python"
+        ],
+        "placement_credit": 0.2857
+      },
+      {
+        "label": "SQL",
+        "aliases": [
+          "sql",
+          "structured query language"
+        ],
+        "weight": 2,
+        "matched": true,
+        "evidence_line": "- Used SQL for data analysis and prepared reports in Excel.",
+        "line_number": 7,
+        "matched_spellings": [
+          "SQL"
+        ],
+        "placement_credit": 0.1429
+      },
+      {
+        "label": "data analysis",
+        "aliases": [
+          "data analysis",
+          "data analytics"
+        ],
+        "weight": 2,
+        "matched": true,
+        "evidence_line": "- Used SQL for data analysis and prepared reports in Excel.",
+        "line_number": 7,
+        "matched_spellings": [
+          "data analysis"
+        ],
+        "placement_credit": 0.1429
+      },
+      {
+        "label": "Excel",
+        "aliases": [
+          "excel"
+        ],
+        "weight": 1,
+        "matched": true,
+        "evidence_line": "- Used SQL for data analysis and prepared reports in Excel.",
+        "line_number": 7,
+        "matched_spellings": [
+          "Excel"
+        ],
+        "placement_credit": 0.1429
+      },
+      {
+        "label": "Tableau",
+        "aliases": [
+          "tableau"
+        ],
+        "weight": 1,
+        "matched": false,
+        "evidence_line": null,
+        "line_number": null,
+        "matched_spellings": [],
+        "placement_credit": 0
+      },
+      {
+        "label": "communication",
+        "aliases": [
+          "communication"
+        ],
+        "weight": 1,
+        "matched": false,
+        "evidence_line": null,
+        "line_number": null,
+        "matched_spellings": [],
+        "placement_credit": 0
+      }
+    ]
+  },
+  "after": {
+    "score": 70.48,
+    "coverage_percent": 77.78,
+    "prominence_percent": 41.27,
+    "matched_count": 4,
+    "requirement_count": 6,
+    "requirements": [
+      {
+        "label": "Python",
+        "aliases": [
+          "python"
+        ],
+        "weight": 2,
+        "matched": true,
+        "evidence_line": "- Built Python REST API endpoints for an internal application.",
+        "line_number": 6,
+        "matched_spellings": [
+          "Python"
+        ],
+        "placement_credit": 0.4286
+      },
+      {
+        "label": "SQL",
+        "aliases": [
+          "sql",
+          "structured query language"
+        ],
+        "weight": 2,
+        "matched": true,
+        "evidence_line": "- Used SQL for data analysis and prepared reports in Excel.",
+        "line_number": 5,
+        "matched_spellings": [
+          "SQL"
+        ],
+        "placement_credit": 0.5714
+      },
+      {
+        "label": "data analysis",
+        "aliases": [
+          "data analysis",
+          "data analytics"
+        ],
+        "weight": 2,
+        "matched": true,
+        "evidence_line": "- Used SQL for data analysis and prepared reports in Excel.",
+        "line_number": 5,
+        "matched_spellings": [
+          "data analysis"
+        ],
+        "placement_credit": 0.5714
+      },
+      {
+        "label": "Excel",
+        "aliases": [
+          "excel"
+        ],
+        "weight": 1,
+        "matched": true,
+        "evidence_line": "- Used SQL for data analysis and prepared reports in Excel.",
+        "line_number": 5,
+        "matched_spellings": [
+          "Excel"
+        ],
+        "placement_credit": 0.5714
+      },
+      {
+        "label": "Tableau",
+        "aliases": [
+          "tableau"
+        ],
+        "weight": 1,
+        "matched": false,
+        "evidence_line": null,
+        "line_number": null,
+        "matched_spellings": [],
+        "placement_credit": 0
+      },
+      {
+        "label": "communication",
+        "aliases": [
+          "communication"
+        ],
+        "weight": 1,
+        "matched": false,
+        "evidence_line": null,
+        "line_number": null,
+        "matched_spellings": [],
+        "placement_credit": 0
+      }
+    ]
+  },
+  "delta": 5.4,
+  "changes": [
+    {
+      "source_line": 4,
+      "before": "Experience",
+      "after": "Experience",
+      "output_line": 3,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 5,
+      "before": "Software engineering intern, Example Corp, 6 months",
+      "after": "Software engineering intern, Example Corp, 6 months",
+      "output_line": 4,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 7,
+      "before": "- Used SQL for data analysis and prepared reports in Excel.",
+      "after": "- Used SQL for data analysis and prepared reports in Excel.",
+      "output_line": 5,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 6,
+      "before": "- Built Python REST API endpoints for an internal application.",
+      "after": "- Built Python REST API endpoints for an internal application.",
+      "output_line": 6,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 8,
+      "before": "- Collaborated with a software team to test application features.",
+      "after": "- Collaborated with a software team to test application features.",
+      "output_line": 7,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 2,
+      "before": "Education",
+      "after": "Education",
+      "output_line": 9,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 3,
+      "before": "BS in Computer Science, Example University, 2024",
+      "after": "BS in Computer Science, Example University, 2024",
+      "output_line": 10,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    }
+  ],
+  "provenance": [
+    {
+      "source_line": 1,
+      "before": "Alex Example",
+      "after": "Alex Example",
+      "output_line": 1,
+      "rewritten": false,
+      "moved": false,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 4,
+      "before": "Experience",
+      "after": "Experience",
+      "output_line": 3,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 5,
+      "before": "Software engineering intern, Example Corp, 6 months",
+      "after": "Software engineering intern, Example Corp, 6 months",
+      "output_line": 4,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 7,
+      "before": "- Used SQL for data analysis and prepared reports in Excel.",
+      "after": "- Used SQL for data analysis and prepared reports in Excel.",
+      "output_line": 5,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 6,
+      "before": "- Built Python REST API endpoints for an internal application.",
+      "after": "- Built Python REST API endpoints for an internal application.",
+      "output_line": 6,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 8,
+      "before": "- Collaborated with a software team to test application features.",
+      "after": "- Collaborated with a software team to test application features.",
+      "output_line": 7,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 2,
+      "before": "Education",
+      "after": "Education",
+      "output_line": 9,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    },
+    {
+      "source_line": 3,
+      "before": "BS in Computer Science, Example University, 2024",
+      "after": "BS in Computer Science, Example University, 2024",
+      "output_line": 10,
+      "rewritten": false,
+      "moved": true,
+      "reason": "Move whole claim blocks with continuations; honor explicit wording and section-order preferences."
+    }
+  ],
+  "unmet_requirements": [
+    "Tableau",
+    "communication"
+  ],
+  "method": "Score = 0.8 × weighted requirement coverage + 0.2 × weighted first-evidence prominence. Prominence per match = 1 − nonblank-line rank / max(1, nonblank-line count − 1). Missing requirements receive zero. JD lines containing required/must/essential have weight 2; others weight 1. The same aliases, weights, and requirements are frozen before tailoring.",
+  "limitations": "Lexical diagnostic, not an ATS score or hiring probability. Curated vocabulary only; no inference of years, seniority, degree equivalence or semantic entailment. Negated/uncertain clauses receive no credit. Tailoring only reorders existing sections/bullets and normalizes explicit technology spellings; it cannot fill qualification gaps. Extracted PDF/DOCX layout is not preserved. Review the text and provenance before use. Indented continuations move with whole claim blocks; ambiguous unindented boundaries freeze the preceding bullet group. Identity and employer metadata are not rewritten. This is not semantic verification of arbitrary resume layouts.",
+  "preferences": {
+    "education_first": false,
+    "preserve_wording": false
+  },
+  "score_interpretation": "Presentation/relevance index 65.08 → 70.48; qualification coverage 77.78% → 77.78%. Ordering can change prominence, not candidate qualifications. User constraints take priority over maximizing this index.",
+  "validation": {
+    "source_rows_preserved": true,
+    "claim_blocks_preserved": true,
+    "verbatim_wording": true
+  }
+}
