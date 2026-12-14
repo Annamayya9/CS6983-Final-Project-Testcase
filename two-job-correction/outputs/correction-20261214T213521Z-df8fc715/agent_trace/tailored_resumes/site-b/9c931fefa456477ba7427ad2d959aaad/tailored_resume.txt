@@ -1,0 +1,10 @@
+Alex Example
+
+Experience
+Software engineering intern, Example Corp, 6 months
+- Used SQL for data analysis and prepared reports in Excel.
+- Built Python REST API endpoints for an internal application.
+- Collaborated with a software team to test application features.
+
+Education
+BS in Computer Science, Example University, 2024
